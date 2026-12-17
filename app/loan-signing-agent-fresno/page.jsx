@@ -94,8 +94,8 @@ export default function LoanSigningPage() {
             <p className="section-label">Loan Signings</p>
             <h1>Loan Signing Agent in Fresno &amp; the Central Valley</h1>
             <p>
-              I&rsquo;m an NNA Certified Loan Signing Agent, background screened, bonded, and
-              carrying $100,000 in E&amp;O coverage. I bring the loan package to your
+              Our signing agents are NNA Certified Loan Signing Agents, background screened,
+              bonded, and carrying $100,000 in E&amp;O coverage. We bring the loan package to your
               kitchen table, your office, or wherever the signing needs to happen &mdash;
               evenings and weekends included.
             </p>
@@ -115,9 +115,9 @@ export default function LoanSigningPage() {
 
         <section>
           <div className="lp-body">
-            <h2>Packages I Sign</h2>
+            <h2>Packages We Sign</h2>
             <p>
-              Escrow officers, title companies, and lenders send me the package; I confirm
+              Escrow officers, title companies, and lenders send us the package; we confirm
               the appointment directly with your borrower and handle it from there.
             </p>
 
@@ -125,7 +125,7 @@ export default function LoanSigningPage() {
               <div className="lp-tile">
                 <h3>Refinance</h3>
                 <p>
-                  Complete notarization and signing of refinance packages. I follow the
+                  Complete notarization and signing of refinance packages. We follow the
                   lender&rsquo;s instructions on dating and on any pages the package flags.
                 </p>
               </div>
@@ -157,7 +157,7 @@ export default function LoanSigningPage() {
               <p>
                 <strong>Loan signings start at $150.</strong> The final amount depends on
                 the number of signers, how far the travel is, and whether printing or
-                scan-backs are needed. Tell me what the lender requires when you book and
+                scan-backs are needed. Tell us what the lender requires when you book and
                 you&rsquo;ll get an exact quote up front &mdash; nothing is added afterward.
               </p>
             </div>
@@ -166,17 +166,17 @@ export default function LoanSigningPage() {
             <ol className="lp-steps">
               <li>
                 <strong>You send the package</strong>
-                Email the documents or arrange for them to be shipped. Tell me the
+                Email the documents or arrange for them to be shipped. Tell us the
                 deadline and whether scan-backs are needed.
               </li>
               <li>
-                <strong>I contact the borrower</strong>
-                I confirm the time and place directly with your signer, and remind them
+                <strong>We contact the borrower</strong>
+                We confirm the time and place directly with your signer, and remind them
                 what ID to have ready.
               </li>
               <li>
                 <strong>We sign</strong>
-                I verify identity, witness every required signature, notarize what needs
+                We verify identity, witness every required signature, notarize what needs
                 notarizing, and check the package page by page before leaving.
               </li>
               <li>
@@ -190,20 +190,20 @@ export default function LoanSigningPage() {
             <p>
               A loan package is often the largest financial document a person ever signs,
               and a signing agent who hurries creates errors that cost everyone a
-              redraw. I let people read. I can point out where a figure appears in the
+              redraw. We let people read. We can point out where a figure appears in the
               document &mdash; the rate, the payment, the closing costs &mdash; so they can
               find and check it themselves.
             </p>
             <p>
-              What I can&rsquo;t do is explain what those terms mean or advise whether the
-              loan is a good idea. I&rsquo;m a Notary Public, not an attorney or a loan
-              officer, and questions about the terms belong with your lender or escrow
+              What we can&rsquo;t do is explain what those terms mean or advise whether the
+              loan is a good idea. Our signing agents are Notaries Public, not attorneys or
+              loan officers, and questions about the terms belong with your lender or escrow
               officer. Being clear about that line is part of doing this job properly.
             </p>
 
-            <h2>Where I Travel</h2>
+            <h2>Where We Travel</h2>
             <p>
-              Fresno and Clovis are my primary service area, and I regularly travel to
+              Fresno and Clovis are our primary service area, and we regularly travel to
               Madera, Sanger, Selma, Kerman, Reedley, Kingsburg, Friant, Shaver Lake, and
               Auberry. Evening and weekend appointments are available, and same-day
               signings are often possible depending on scheduling.
