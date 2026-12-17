@@ -94,9 +94,9 @@ export default function TrustSigningPage() {
             <p className="section-label">Trust &amp; Estate Signings</p>
             <h1>Trust &amp; Estate Signing Notary in Fresno</h1>
             <p>
-              An estate plan is usually signed once, and it has to be right. I bring the
+              An estate plan is usually signed once, and it has to be right. We bring the
               notary work to your kitchen table, your attorney&rsquo;s office, or a care
-              facility, and I take the time to go through a package page by page rather
+              facility, and we take the time to go through a package page by page rather
               than rushing you through a stack of tabs.
             </p>
             <div className="lp-cta-row">
@@ -115,9 +115,9 @@ export default function TrustSigningPage() {
 
         <section>
           <div className="lp-body">
-            <h2>Documents I Notarize in an Estate Package</h2>
+            <h2>Documents We Notarize in an Estate Package</h2>
             <p>
-              Most trust packages that come across my table contain some combination of
+              Most trust packages that come across our table contain some combination of
               these. Your attorney or document preparer will have flagged which pages need
               a notary.
             </p>
@@ -143,7 +143,7 @@ export default function TrustSigningPage() {
                 <h3>Powers of Attorney</h3>
                 <p>
                   Durable and financial powers of attorney. If your attorney has tabbed a
-                  signature line for notarization, I&rsquo;ll handle it at the same
+                  signature line for notarization, we&rsquo;ll handle it at the same
                   appointment.
                 </p>
               </div>
@@ -151,7 +151,7 @@ export default function TrustSigningPage() {
                 <h3>Advance Health Care Directive</h3>
                 <p>
                   If your document is set up to be notarized rather than witnessed,
-                  I&rsquo;ll take care of it while I&rsquo;m there. Your attorney or document
+                  we&rsquo;ll take care of it while we&rsquo;re there. Your attorney or document
                   preparer will have marked which.
                 </p>
               </div>
@@ -159,7 +159,7 @@ export default function TrustSigningPage() {
                 <h3>Grant &amp; Trust Transfer Deeds</h3>
                 <p>
                   The deed that moves your home into the trust. These come with a notarial
-                  certificate attached, and I complete it so the document goes back to you
+                  certificate attached, and we complete it so the document goes back to you
                   ready to file.
                 </p>
               </div>
@@ -177,7 +177,7 @@ export default function TrustSigningPage() {
               <p>
                 <strong>Trust and estate signings start at $125.</strong> California sets
                 the notarial fee at $15 per notarized signature, plus travel, and most
-                trust packages run between six and twelve signatures. Tell me roughly how
+                trust packages run between six and twelve signatures. Tell us roughly how
                 many signature pages are tabbed when you book and you&rsquo;ll get an exact
                 quote up front &mdash; nothing is added afterward.
               </p>
@@ -186,7 +186,7 @@ export default function TrustSigningPage() {
             <h2>How a Trust Signing Works</h2>
             <ol className="lp-steps">
               <li>
-                <strong>You tell me what&rsquo;s in the package</strong>
+                <strong>You tell us what&rsquo;s in the package</strong>
                 Roughly how many notarized signatures, whether a deed is included, and
                 whether anyone signing has mobility or health limitations.
               </li>
@@ -198,13 +198,13 @@ export default function TrustSigningPage() {
               </li>
               <li>
                 <strong>We go through it unhurried</strong>
-                I verify identity, watch each signature, and complete the notarial
-                certificates. I can point out where something appears in the document,
-                though I can&rsquo;t explain what it means.
+                We verify identity, watch each signature, and complete the notarial
+                certificates. We can point out where something appears in the document,
+                though we can&rsquo;t explain what it means.
               </li>
               <li>
                 <strong>You leave with a complete package</strong>
-                I check every tabbed page before I go. If a deed needs recording, it goes
+                We check every tabbed page before we go. If a deed needs recording, it goes
                 back to you or your attorney ready to file with the county.
               </li>
             </ol>
@@ -215,20 +215,20 @@ export default function TrustSigningPage() {
               driver&rsquo;s license or DMV ID, a U.S. passport, an out-of-state license,
               or another government ID that is current or was issued within the past five
               years. Names should match the document; if your trust says Margaret and your
-              license says Peggy, tell me beforehand so we can sort it out rather than
+              license says Peggy, tell us beforehand so we can sort it out rather than
               stopping mid-signing.
             </p>
             <p>
-              Leave signature lines blank until I arrive. A signature I did not witness
+              Leave signature lines blank until we arrive. A signature the notary did not witness
               can&rsquo;t be notarized, and re-signing a whole trust package is nobody&rsquo;s
               idea of a good afternoon.
             </p>
 
-            <h2>Where I Travel</h2>
+            <h2>Where We Travel</h2>
             <p>
-              Fresno and Clovis are my primary service area, and I regularly travel to
+              Fresno and Clovis are our primary service area, and we regularly travel to
               Madera, Sanger, Selma, Kerman, Reedley, Kingsburg, Friant, Shaver Lake, and
-              Auberry. I also come to hospitals, assisted living facilities, rehabilitation
+              Auberry. We also come to hospitals, assisted living facilities, rehabilitation
               centers, and care homes, which is often where estate documents get signed
               when time matters.
             </p>
