@@ -10,7 +10,7 @@ const faqSchema = {
       "name": "Can you give me legal advice or tell me which document I need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. I am a Notary Public, not an attorney licensed to practice law. I cannot give legal advice, prepare legal documents, or advise which document you need. For any legal questions, please consult a licensed attorney. My role is to verify your identity and witness your signature."
+        "text": "No. Our notaries are Notaries Public, not attorneys licensed to practice law. We cannot give legal advice, prepare legal documents, or advise which document you need. For any legal questions, please consult a licensed attorney. Our role is to verify your identity and witness your signature."
       }
     },
     {
@@ -50,7 +50,7 @@ const faqSchema = {
       "name": "Do you charge extra for same-day, after-hours, or holiday appointments?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Last-minute and same-day requests, appointments outside normal business hours, and major holidays carry an additional fee on top of the standard notarization and travel fees. The amount depends on the timing and how far I’m traveling. You will always be quoted the full cost before the appointment is booked."
+        "text": "Yes. Last-minute and same-day requests, appointments outside normal business hours, and major holidays carry an additional fee on top of the standard notarization and travel fees. The amount depends on the timing and how far we’re traveling. You will always be quoted the full cost before the appointment is booked."
       }
     },
     {
@@ -90,7 +90,7 @@ const faqSchema = {
       "name": "What payment methods do you accept?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For your convenience, I accept cash, card and Apple Pay (via Square), Venmo, PayPal, and Zelle. Payment is collected at the appointment."
+        "text": "For your convenience, we accept cash, card and Apple Pay (via Square), Venmo, PayPal, and Zelle. Payment is collected at the appointment."
       }
     },
     {
@@ -432,7 +432,7 @@ export default function HomePage() {
 
             <div className="sa-body">
               <p className="sa-lede">
-                I come to you — home, office, hospital, care facility, or
+                We come to you — home, office, hospital, care facility, or
                 correctional facility — throughout Fresno County and the
                 surrounding valley.
               </p>
@@ -456,7 +456,7 @@ export default function HomePage() {
 
               <p className="sa-note">
                 …and nearby Central Valley communities. Don&rsquo;t see your city?{" "}
-                <a href="sms:15593927420">Text (559) 392-7420</a> — I likely still cover it.
+                <a href="sms:15593927420">Text (559) 392-7420</a> — we likely still cover it.
               </p>
             </div>
           </div>
@@ -472,10 +472,10 @@ export default function HomePage() {
           </div>
 
           <div>
-            <p className="section-label">About Me</p>
+            <p className="section-label">About Us</p>
             <h2>A Higher Standard of Mobile Notary Service</h2>
             <p>
-              <strong>Hannah Tosi | Fresno Notary Public</strong>
+              <strong>Hannah Tosi | Founder &amp; Fresno Notary Public</strong>
             </p>
 
             <p>
@@ -541,10 +541,10 @@ export default function HomePage() {
                 <h3>Can you give me legal advice or tell me which document I need?</h3>
               </summary>
               <p>
-                No. I am a Notary Public, not an attorney licensed to practice
-                law. I cannot give legal advice, prepare legal documents, or
-                advise which document you need. For any legal questions, please
-                consult a licensed attorney. My role is to verify your identity
+                No. Our notaries are Notaries Public, not attorneys licensed to
+                practice law. We cannot give legal advice, prepare legal documents,
+                or advise which document you need. For any legal questions, please
+                consult a licensed attorney. Our role is to verify your identity
                 and witness your signature.
               </p>
             </details>
@@ -602,7 +602,7 @@ export default function HomePage() {
                 Yes. Last-minute and same-day requests, appointments outside
                 normal business hours, and major holidays carry an additional fee
                 on top of the standard notarization and travel fees. The amount depends
-                on the timing and how far I&rsquo;m traveling. You will always be
+                on the timing and how far we&rsquo;re traveling. You will always be
                 quoted the full cost before the appointment is booked.
               </p>
             </details>
@@ -654,7 +654,7 @@ export default function HomePage() {
                 <h3>What payment methods do you accept?</h3>
               </summary>
               <p>
-                For your convenience, I accept cash, card and Apple Pay (via Square), Venmo,
+                For your convenience, we accept cash, card and Apple Pay (via Square), Venmo,
                 PayPal, and Zelle. Payment is collected at the appointment.
               </p>
             </details>
@@ -673,11 +673,11 @@ export default function HomePage() {
 
         <section id="contact" className="dark">
           <div className="center">
-            <p className="section-label">Contact Me</p>
+            <p className="section-label">Contact Us</p>
             <h2>Let’s Get Your Documents Notarized</h2>
             <p className="appt-only">
               <strong>By appointment only.</strong> Call or text{" "}
-              <a href="tel:15593927420">(559) 392-7420</a> and I&rsquo;ll find a time
+              <a href="tel:15593927420">(559) 392-7420</a> and we&rsquo;ll find a time
               that works for you &mdash; evenings, weekends, and same-day appointments
               are often available.
             </p>
@@ -689,8 +689,8 @@ export default function HomePage() {
                 <Icon type="message" />
               </div>
               <div>
-                <h3>Text Me</h3>
-                <p>The fastest way to reach me for same-day availability, pricing, and appointment details.</p>
+                <h3>Text Us</h3>
+                <p>The fastest way to reach us for same-day availability, pricing, and appointment details.</p>
                 <a className="btn btn-light contact-btn" href="sms:15593927420">
                   Text (559) 392-7420
                 </a>
@@ -702,7 +702,7 @@ export default function HomePage() {
                 <Icon type="phone" />
               </div>
               <div>
-                <h3>Call Me</h3>
+                <h3>Call Us</h3>
                 <p>Prefer to talk it through? Call directly for questions, quotes, or to book your appointment.</p>
                 <a className="btn btn-light contact-btn" href="tel:15593927420">
                   Call (559) 392-7420
@@ -715,7 +715,7 @@ export default function HomePage() {
                 <Icon type="mail" />
               </div>
               <div>
-                <h3>Email Me</h3>
+                <h3>Email Us</h3>
                 <p>Send questions, document details, or appointment requests.</p>
                 <a className="btn btn-light contact-btn email-btn" href="mailto:hannah@cvnotarygroup.com">
                   hannah@cvnotarygroup.com
@@ -726,7 +726,7 @@ export default function HomePage() {
 
           <div className="footer-note">
             <p>
-              I am a Notary Public, not an attorney licensed to practice law. I may not give legal advice or accept fees for legal advice. I can only provide notarial services.
+              Our notaries are Notaries Public, not attorneys licensed to practice law. We may not give legal advice or accept fees for legal advice. We can only provide notarial services.
             </p>
 
             <p>
