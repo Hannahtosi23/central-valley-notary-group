@@ -1,5 +1,6 @@
 import SiteHeader from "./components/SiteHeader";
 import MobileBar from "./components/MobileBar";
+import lssLogo from "./components/lssLogo";
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -519,6 +520,9 @@ export default function HomePage() {
                 loading="lazy"
               />
             </a>
+            <span style={{ display: "flex", alignItems: "center", background: "#ffffff", borderRadius: 14, padding: "8px 14px", marginLeft: 18 }}>
+              <img src={lssLogo} alt="Loan Signing System" width="150" height="72" loading="lazy" style={{ width: 150, height: 72, borderRadius: 0 }} />
+            </span>
           </div>
           <div className="cred-row">
             <span className="cred-badge"><span className="cred-ic" aria-hidden="true"></span>Commissioned California Notary Public</span>
