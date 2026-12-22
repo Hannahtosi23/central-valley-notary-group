@@ -734,7 +734,7 @@ export default function HomePage() {
             </p>
 
             <p>
-              Your privacy matters. All personal information and documents shared with Central Valley Notary Group are kept strictly confidential and used only to complete your requested notarial services.
+              Your privacy matters. We use your information only to provide our services and meet legal requirements. Read our <a href="/privacy-policy" style={{ color: "inherit", textDecoration: "underline" }}>Privacy Policy</a>.
             </p>
 
             <p>
