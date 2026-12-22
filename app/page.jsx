@@ -503,7 +503,7 @@ export default function HomePage() {
                   <section id="credentials" className="cred-band">
           <div className="center">
             <p className="section-label">Credentials &amp; Trust</p>
-            <h2>Credentials You Can Count On</h2>
+            <h2 style={{ textWrap: "balance" }}>Credentials You Can Count On</h2>
           </div>
           <div className="cred-seal">
             <a
@@ -520,8 +520,8 @@ export default function HomePage() {
                 loading="lazy"
               />
             </a>
-            <span style={{ display: "flex", alignItems: "center", background: "#ffffff", borderRadius: 14, padding: "8px 14px", marginLeft: 18 }}>
-              <img src={lssLogo} alt="Loan Signing System" width="150" height="72" loading="lazy" style={{ width: 150, height: 72, borderRadius: 0 }} />
+            <span style={{ display: "flex", alignItems: "center", alignSelf: "center", background: "#faf6ec", borderRadius: 14, padding: "8px 12px", marginLeft: 18 }}>
+              <img src={lssLogo} alt="Loan Signing System" width="125" height="60" loading="lazy" style={{ width: 125, height: 60, borderRadius: 0, mixBlendMode: "multiply" }} />
             </span>
           </div>
           <div className="cred-row">
